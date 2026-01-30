@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contacts Manager</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="app">
+
+    <header>
+      <h1>📇 Contacts</h1>
+      <button id="logoutBtn" class="ghost hidden">Logout</button>
+    </header>
+
+    <!-- AUTH -->
+    <section id="auth">
+      <h2>Welcome 👋</h2>
+
+      <input id="email" type="email" placeholder="Email" />
+      <input id="password" type="password" placeholder="Password" />
+
+      <div class="auth-actions">
+        <button onclick="register()">Register</button>
+        <button class="secondary" onclick="login()">Login</button>
+      </div>
+
+      <p id="authMsg" class="msg"></p>
+    </section>
+
+    <!-- CONTACTS -->
+    <section id="contactsSection" class="hidden">
+
+      <div class="new-contact">
+        <input id="name" placeholder="Name" />
+        <input id="phone" placeholder="Phone" />
+        <input id="contactEmail" placeholder="Email" />
+        <button onclick="createContact()">Add</button>
+      </div>
+
+      <div id="contactsList" class="contacts"></div>
+
+    </section>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
